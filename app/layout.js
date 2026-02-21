@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
     <ClerkProvider>
       <html lang="en">
         <head>
-          <link rel="icon" href="/logo-white.png" sizes="any" />
+          <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         </head>
         <body className={`${inter.className}`}>
           <Header />

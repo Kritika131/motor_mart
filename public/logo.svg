@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#22c55e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="8" width="44" height="44" rx="10" fill="url(#grad)"/>
+  <path d="M14 36 L24 20 L34 36" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="38" r="3" fill="white"/>
+  <text x="56" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#1e293b" letter-spacing="-1">Motor</text>
+  <text x="155" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="url(#grad)" letter-spacing="-1">Mart</text>
+</svg>
